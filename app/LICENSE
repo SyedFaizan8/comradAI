@@ -1,0 +1,28 @@
+MIT-Like Custom License with Restrictions
+
+Copyright (c) 2025 Syed Faizan
+
+Permission is granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to use the Software for personal, non-commercial, and ethical purposes, subject to the following conditions:
+
+1. The Software may not be sold or used for commercial purposes.
+2. The Software may not be used in any harmful, unethical, illegal, or malicious activity.
+3. This Software is provided "as-is" without any warranty.
+
+Platform Limitations
+
+- Only supports 64-bit computers running Windows or Linux.
+- macOS is not supported at this time.
+
+Windows Audio Recording Requirement
+
+This application records system audio using the Virtual Audio Capturer device.
+
+Install Virtual Audio Capturer (included in ZIP):
+
+1. Locate the `virtual-audio-capturer-setup.exe` file included in this software's ZIP package.
+2. Run the installer and complete the installation process.
+
+Note:
+
+- No additional drivers (e.g., Realtek) are required.
+- The included installer is safe and required for proper functionality.

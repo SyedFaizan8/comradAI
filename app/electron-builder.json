@@ -1,0 +1,33 @@
+{
+  "appId": "com.helping-nature.job",
+  "productName": "Helping Nature",
+  "files": ["dist-electron", "dist-react"],
+  "extraResources": ["dist-electron/preload.cjs",  "src/resources/**"],
+  "icon": "./desktop.ico",
+  "mac": {
+    "target": "dmg"
+  },
+  "linux": {
+    "target": "AppImage",
+    "category": "Utility",
+    "icon": "./desktop.png"
+  },
+  "win": {
+    "target": ["nsis"],
+    "icon": "./desktop.ico"
+  },
+  "nsis":{
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": false,
+      "shortcutName": "Helping Nature",
+      "license": "LICENSE",
+      "installerIcon": "./desktop.ico",
+      "uninstallerIcon": "./desktop.ico",
+      "uninstallDisplayName": "Uninstall Helping Nature",
+      "artifactName": "${productName} Setup ${version}.${ext}"
+  }
+}
